@@ -15,12 +15,12 @@
 - Lặp menu cho đến khi chọn `5`: kiểm tra lựa chọn `1`-`5` (sai thì báo lỗi và hỏi lại), gọi hàm xử lý chức năng `1`-`4` (bắt lỗi `ValueError` và in `Lỗi: <thông báo>`), chọn `5` thì in `Đã đóng sổ kho. Hẹn gặp lại!` và dừng.
 ## 3. Top 3 và thứ tự của kho; bộ nhớ phụ
 - Không sắp xếp thẳng trên danh sách kho để tránh làm xáo trộn thứ tự gốc của kho và thứ tự khi bằng số lượng tồn.
-- Sắp xếp trên bản sao/danh sách chỉ mục (`sorted`) tốn bộ nhớ phụ $O(n)$ theo số đầu sách $n$.
+- Sắp xếp trên bản sao/danh sách chỉ mục (`sorted`) tốn bộ nhớ phụ O(n) theo số đầu sách n.
 ## 4. Big-O
 
 | Chức năng | Big-O thời gian | Lý do |
 |---|---|---|
 | 1. Xem kho sách| O(n)| Duyệt hết n đầu sách để in và tính tổng|
-| 2. Nhập sách| O(n)| Tìm mã tối đa n bước; thêm cuối kho tốn $O(1)$ amortized|
+| 2. Nhập sách| O(n)| Tìm mã tối đa n bước; thêm cuối kho tốn O(1) amortized|
 | 3. Bán sách| O(n)| Quét tối đa n đầu sách để tìm mã trước khi trừ tồn|
 | 4. Top 3 tồn nhiều nhất| O(log n)| Sắp xếp danh sách n phần tử (hoặc O(n) nếu quét trực tiếp lấy top 3)|
